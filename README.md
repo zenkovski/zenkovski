@@ -8,24 +8,14 @@ Based in Czechia · **open to remote work** (long-term contract or role) buildin
 
 #### 📞 Now: [NezmešCALL](https://nezmescall.cz), my own product
 
-An AI phone receptionist for Czech small businesses. When the owner can't pick up, **Bob** answers in natural Czech, finds out what the caller needs, books a slot in the calendar and sends a summary to Telegram. Live since December 2026, running for its first clients.
+An AI phone receptionist for Czech small businesses. When the owner can't pick up, **Bob** answers in natural Czech, finds out what the caller needs, books a slot in the calendar and sends the owner a short summary. Live since December 2026, running for its first clients.
 
-```mermaid
-flowchart LR
-    A[Caller] -->|missed call is forwarded| B[Twilio number]
-    B --> C[Voice agent<br/>ElevenLabs]
-    C -->|before Bob speaks| D[Who is calling?<br/>past calls + public records]
-    C -->|tools| E[Calendar · notes · transfer]
-    C -->|after the call| F[Summary + transcript<br/>Telegram]
-    F --> G[Owner confirms<br/>with one tap]
-```
+- Talks like a real receptionist, books appointments, passes urgent calls to the owner
+- Knows who is calling before it answers, and filters out spam
+- The owner controls Bob from a chat app, by text or voice message
+- Each client gets their own separate setup, nothing is shared between clients
 
-- **One isolated stack per client**: own number, agent, data store, Telegram bot and server process. Nothing is shared between clients.
-- Owner controls Bob by chat or voice message: opening hours, greeting, voice, calendar.
-- Knows who is calling before it answers (earlier calls, public business records) and warns about numbers banks say they never call from.
-- Stack: ElevenLabs Agents · Twilio · Cloudflare Pages Functions · Node.js on a VPS · Telegram Bot API · Google Calendar · Gemini
-
-The product code is private. The public projects below show how I build and test.
+Built solo, end to end. The product is closed source. Try the demo line on [nezmescall.cz](https://nezmescall.cz).
 
 ---
 
