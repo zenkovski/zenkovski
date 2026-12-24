@@ -21,6 +21,17 @@ Built solo, end to end. The product is closed source. Try the demo line on [nezm
 
 #### 🧪 Public projects
 
+**Built for people to use**
+
+| Project | What it is | Live | CI |
+|---|---|---|---|
+| [paper-to-menu](https://github.com/zenkovski/paper-to-menu) | Photo or voice in, printed A4 lunch menu out. Built for a local restaurant: about 30 minutes a day became 5. The model is not allowed to invent prices | [demo](https://paper-to-menu.vercel.app) | [![tests](https://github.com/zenkovski/paper-to-menu/actions/workflows/test.yml/badge.svg)](https://github.com/zenkovski/paper-to-menu/actions/workflows/test.yml) |
+| [woodshop-case-study](https://github.com/zenkovski/woodshop-case-study) | Web shop and back office for a real Czech firewood business: orders, stock, delivery calendar, invoices, WhatsApp, AI phone assistant. Case study with a demo on made-up data, source is private | [demo](https://polinkarna.vercel.app) | |
+| [stream-linkos](https://github.com/zenkovski/stream-linkos) | Collects links from live chat on Kick (a streaming site) into cards with previews and votes, live as people post them. Official Kick API, signed webhooks, message text is never stored | [stream-linkos.fun](https://stream-linkos.fun) | |
+| [motion-kit](https://github.com/zenkovski/motion-kit) | Motion design as code: renderer, sound toolkit, fonts and QA, written so AI agents can use it | | |
+
+**AI that gets measured**
+
 | Project | What it is | Live | CI |
 |---|---|---|---|
 | [kontrola-faktur](https://github.com/zenkovski/kontrola-faktur) | Invoice checks where AI reads and code decides. Web, REST API, MCP. Eval: 40 / 40 decisions, 0 false approvals; 151 tests | [demo](https://kontrola-faktur.web-ukazka.pages.dev) | [![tests](https://github.com/zenkovski/kontrola-faktur/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/kontrola-faktur/actions/workflows/tests.yml) |
@@ -28,8 +39,6 @@ Built solo, end to end. The product is closed source. Try the demo line on [nezm
 | [rag-demo](https://github.com/zenkovski/rag-demo) | Cited-answer RAG over 4 Czech labour laws. Hybrid retrieval, FastAPI, MCP. 108 / 112 correct answers on 134 held-out questions | [lukas-rag.vercel.app](https://lukas-rag.vercel.app) | [![tests](https://github.com/zenkovski/rag-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/rag-demo/actions/workflows/tests.yml) |
 | [ai-red-team](https://github.com/zenkovski/ai-red-team) | I attack my own AI apps (invoice checker, RAG). 347 attacks, 23 findings, all Medium fixed | [report](https://red-team.web-ukazka.pages.dev) | |
 | [qa-portfolio](https://github.com/zenkovski/qa-portfolio) | Playwright + TypeScript: UI, API, a11y, security, black-box tests of my RAG app. 117 cases in 4 browsers, 22 bug reports | [lukas-qa.vercel.app](https://lukas-qa.vercel.app) | [![tests](https://github.com/zenkovski/qa-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/qa-portfolio/actions/workflows/tests.yml) |
-| [woodshop-case-study](https://github.com/zenkovski/woodshop-case-study) | Web shop and back office for a real Czech firewood business: orders, stock, delivery calendar, invoices, WhatsApp, AI phone assistant. Case study with a demo on made-up data, source is private | [demo](https://polinkarna.vercel.app) | |
-| [motion-kit](https://github.com/zenkovski/motion-kit) | Motion design as code: renderer, sound toolkit, fonts and QA, written so AI agents can use it | | |
 
 ---
 
