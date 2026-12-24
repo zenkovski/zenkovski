@@ -23,7 +23,7 @@ Built solo, end to end. The product is closed source. Try the demo line on [nezm
 
 I'm not an influencer. I'm pretty much a ghost on social media and I don't promote these repos anywhere, so don't look for stars or a crowd here. I started publishing some of my work so that people who open my profile can see what I can do and how varied it is.
 
-You don't have to take my word for it: open the demos, read the code, run the tests.
+What I care about is that you can see it and try it yourself. Almost every project has a live demo, so click around and test it. These are working projects, not mockups. I won't tell you everything is perfect: there is always something to improve, and I keep improving it.
 
 **AI that gets measured**
 
