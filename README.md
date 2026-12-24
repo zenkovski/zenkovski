@@ -35,6 +35,7 @@ Built solo, end to end. The product is closed source. Try the demo line on [nezm
 
 | Project | What it is | Live | CI |
 |---|---|---|---|
+| [blockout-to-film](https://github.com/zenkovski/blockout-to-film) | Plan a camera move with grey boxes in Blender, check it for free, then let an AI video model turn it into a film shot. Python tools and a step-by-step tutorial with four finished shots | [video](https://github.com/zenkovski/blockout-to-film#readme) | |
 | [paper-to-menu](https://github.com/zenkovski/paper-to-menu) | Photo or voice in, printed A4 lunch menu out. Built for a local restaurant: about 30 minutes a day became 5. The model is not allowed to invent prices | [demo](https://paper-to-menu.vercel.app) | [![tests](https://github.com/zenkovski/paper-to-menu/actions/workflows/test.yml/badge.svg)](https://github.com/zenkovski/paper-to-menu/actions/workflows/test.yml) |
 | [woodshop-case-study](https://github.com/zenkovski/woodshop-case-study) | Web shop and back office for a real Czech firewood business: orders, stock, delivery calendar, invoices, WhatsApp, AI phone assistant. Case study with a demo on made-up data, source is private | [demo](https://polinkarna.vercel.app) | |
 | [stream-linkos](https://github.com/zenkovski/stream-linkos) | Collects links from live chat on Kick (a streaming site) into cards with previews and votes, live as people post them. Official Kick API, signed webhooks, message text is never stored | [stream-linkos.fun](https://stream-linkos.fun) | |
