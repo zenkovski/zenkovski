@@ -44,7 +44,8 @@ What I care about is that you can see it and try it yourself. Almost every proje
 | [woodshop-case-study](https://github.com/zenkovski/woodshop-case-study) | Web shop and back office for a real Czech firewood business: orders, stock, delivery calendar, invoices, WhatsApp, AI phone assistant. Case study with a demo on made-up data, source is private | [demo](https://polinkarna.vercel.app) | |
 | [stream-linkos](https://github.com/zenkovski/stream-linkos) | Collects links from live chat on Kick (a streaming site) into cards with previews and votes, live as people post them. Official Kick API, signed webhooks, message text is never stored. Made for Czech and Slovak streamers, so the site is in Czech | [stream-linkos.fun](https://stream-linkos.fun) | [![tests](https://github.com/zenkovski/stream-linkos/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/stream-linkos/actions/workflows/tests.yml) |
 | [shader-gallery](https://github.com/zenkovski/shader-gallery) | 38 animated WebGPU backgrounds in 9 colours: pick one, see it live, copy the code. Built on the MIT `shaders` library, with my own mixes | [gallery](https://shadery.web-ukazka.pages.dev) | |
-| [motion-kit](https://github.com/zenkovski/motion-kit) | Motion-design films as code: a web page draws each frame, a script composes the sound. Written so AI agents can use it, runs without a graphics card | [film](https://github.com/zenkovski/motion-kit#readme) | [![tests](https://github.com/zenkovski/motion-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/motion-kit/actions/workflows/tests.yml) |
+
+<sub>Older: [motion-kit](https://github.com/zenkovski/motion-kit), motion-design films as code. This version is outdated, a better one is on the way.</sub>
 
 ---
 
